@@ -1,6 +1,6 @@
-# testproject
+# Counter app
 
-A new Flutter project.
+This is the simple counter app.
 
 ## Getting Started
 
